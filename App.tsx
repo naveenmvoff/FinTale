@@ -8,16 +8,17 @@ import Audience from './components/Audience';
 import Impact from './components/Impact';
 import CTA from './components/CTA';
 import Footer from './components/Footer';
+import { Analytics } from "@vercel/analytics/next"
 
 function App() {
   return (
     <div className="min-h-screen flex flex-col font-sans">
       <Navbar />
-      
+
       <main className="flex-grow">
         <Hero />
         <div className="-mt-20 md:-mt-32 relative z-20 px-4">
-            <VideoSection />
+          <VideoSection />
         </div>
         <ProblemSolution />
         <Features />
@@ -25,8 +26,9 @@ function App() {
         <Impact />
         <CTA />
       </main>
-      
+
       <Footer />
+      <Analytics />
     </div>
   );
 }
