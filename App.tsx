@@ -8,7 +8,7 @@ import Audience from './components/Audience';
 import Impact from './components/Impact';
 import CTA from './components/CTA';
 import Footer from './components/Footer';
-import { Analytics } from "@vercel/analytics/next"
+import { Analytics } from "@vercel/analytics/react"
 
 function App() {
   return (
